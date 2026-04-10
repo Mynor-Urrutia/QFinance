@@ -1,0 +1,54 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+*.log
+
+.env
+.env.local
+.env.production
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+.coverage
+htmlcov/
+.pytest_cache/
+
+.DS_Store
+Thumbs.db
+
+# Docker
+.dockerignore
+
+# Backend
+backend/db.sqlite3
+backend/staticfiles/
+backend/mediafiles/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Python virtualenv
+venv/
+backend/venv/
+.venv/
+
+# Claude Code / SDD
+.claude/
+.atl/
+
+# Scripts de prueba sueltos
+backend/check_account.py
+backend/test_update.py
+
+# MySQL data
+mysql/data/

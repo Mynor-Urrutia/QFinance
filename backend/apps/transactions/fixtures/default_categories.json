@@ -1,0 +1,182 @@
+[
+  {
+    "model": "transactions.category",
+    "pk": 1,
+    "fields": {
+      "tenant": null,
+      "name": "Salario",
+      "type": "income",
+      "icon": "briefcase",
+      "color": "#22c55e",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 2,
+    "fields": {
+      "tenant": null,
+      "name": "Freelance",
+      "type": "income",
+      "icon": "laptop",
+      "color": "#16a34a",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 3,
+    "fields": {
+      "tenant": null,
+      "name": "Inversiones",
+      "type": "income",
+      "icon": "trending-up",
+      "color": "#15803d",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 4,
+    "fields": {
+      "tenant": null,
+      "name": "Regalos",
+      "type": "income",
+      "icon": "gift",
+      "color": "#166534",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 5,
+    "fields": {
+      "tenant": null,
+      "name": "Otros Ingresos",
+      "type": "income",
+      "icon": "plus-circle",
+      "color": "#14532d",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 6,
+    "fields": {
+      "tenant": null,
+      "name": "Alimentación",
+      "type": "expense",
+      "icon": "utensils",
+      "color": "#ef4444",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 7,
+    "fields": {
+      "tenant": null,
+      "name": "Transporte",
+      "type": "expense",
+      "icon": "car",
+      "color": "#f97316",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 8,
+    "fields": {
+      "tenant": null,
+      "name": "Vivienda",
+      "type": "expense",
+      "icon": "home",
+      "color": "#eab308",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 9,
+    "fields": {
+      "tenant": null,
+      "name": "Servicios",
+      "type": "expense",
+      "icon": "zap",
+      "color": "#eab308",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 10,
+    "fields": {
+      "tenant": null,
+      "name": "Salud",
+      "type": "expense",
+      "icon": "heart",
+      "color": "#ec4899",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 11,
+    "fields": {
+      "tenant": null,
+      "name": "Entretenimiento",
+      "type": "expense",
+      "icon": "film",
+      "color": "#8b5cf6",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 12,
+    "fields": {
+      "tenant": null,
+      "name": "Educación",
+      "type": "expense",
+      "icon": "book",
+      "color": "#3b82f6",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 13,
+    "fields": {
+      "tenant": null,
+      "name": "Shopping",
+      "type": "expense",
+      "icon": "shopping-bag",
+      "color": "#f43f5e",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 14,
+    "fields": {
+      "tenant": null,
+      "name": "Suscripciones",
+      "type": "expense",
+      "icon": "repeat",
+      "color": "#a855f7",
+      "is_system": true
+    }
+  },
+  {
+    "model": "transactions.category",
+    "pk": 15,
+    "fields": {
+      "tenant": null,
+      "name": "Otros Gastos",
+      "type": "expense",
+      "icon": "more-horizontal",
+      "color": "#6b7280",
+      "is_system": true
+    }
+  }
+]
